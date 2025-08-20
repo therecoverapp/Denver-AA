@@ -1,0 +1,5582 @@
+[
+  {
+    "Time": "2:00 PMTuesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMTuesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMTuesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "4:00 PMTuesday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:00 PMTuesday",
+    "Location": "ZoomPhone",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "10576 W Alameda Ave STE 2Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMTuesday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:45 PMTuesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMTuesday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMTuesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMTuesday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "17701 W 16th Ave",
+    "City": "Golden"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "27772 Iris Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "3601 S Sherman St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "980 N Clarkson St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMTuesday",
+    "Location": "597 S Clinton St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "7195 Simms St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "700 Bonnie Brae Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "111 E Del Mar CirZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "7137 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "11805 S Pine Dr",
+    "City": "Parker"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "3120 Irving St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMTuesday",
+    "Location": "5455 W 38th AveZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "6:45 PMTuesday",
+    "Location": "10576 W Alameda Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "5624 Yarrow St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "2600 S Lewis Way #108Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "10304 W Belleview Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "25201 Golden Gate Canyon Rd",
+    "City": "Golden"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "325 S Banner St",
+    "City": "Elizabeth"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "7530 W 38th AveZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "1200 South St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "1601 S Clarkson St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "21755 E Smoky Hill Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "6335 S Holly St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMTuesday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:15 PMTuesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:15 PMTuesday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "825 Kohl St",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "5927 Miller St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "1205 E 8th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "9669 Huron St Suite #102",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "8120 Sheridan Boulevard",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "1525 Havana St b",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "1900 N Harlan St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "8700 E 21st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "7400 W 80th Ave",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "1401 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "28628 Buffalo Park RdZoom",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "7:30 PMTuesday",
+    "Location": "9203 S University Blvd",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "1271 W Littleton Blvd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "8085 E Hampden Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "8:00 PMTuesday",
+    "Location": "11805 S Pine Dr",
+    "City": "Parker"
+  },
+  {
+    "Time": "8:30 PMTuesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:30 PMTuesday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "9:00 PMTuesday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "10:00 PMTuesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMWednesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMWednesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "6:30 AMWednesday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMWednesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMWednesday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMWednesday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMWednesday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMWednesday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:45 AMWednesday",
+    "Location": "3600 S Clarkson StZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMWednesday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMWednesday",
+    "Location": "8545 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMWednesday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "1320 Arapahoe St",
+    "City": "Golden"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMWednesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMWednesday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMWednesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 AMWednesday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:15 AMWednesday",
+    "Location": "1959 N Hwy 83",
+    "City": "Franktown"
+  },
+  {
+    "Time": "9:00 AMWednesday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:30 AMWednesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:30 AMWednesday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMWednesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMWednesday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "545 W 10th Ave",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "1820 Broadway",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "10242 E 16th AveZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "5980 County Hwy 73Zoom",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "8035 S Quebec St",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "12:00 PMWednesday",
+    "Location": "9200 W 10th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "2:00 PMWednesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "2:00 PMWednesday",
+    "Location": "8931 Huron StZoomPhone",
+    "City": "Thornton"
+  },
+  {
+    "Time": "3:00 PMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMWednesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMWednesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:30 PMWednesday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:00 PMWednesday",
+    "Location": "ZoomPhone",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "10576 W Alameda Ave STE 2Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMWednesday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:45 PMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMWednesday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMWednesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMWednesday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "2701 S Indiana St",
+    "City": "Superior"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "600 Gilpin St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "980 N Clarkson St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "29823 Troutdale Scenic Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "6:00 PMWednesday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "23 Lincoln StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "401 W Mineral Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "7405 Lookout Rd",
+    "City": "Longmont"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "3690 Cherry Creek S Dr",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "1401 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:30 PMWednesday",
+    "Location": "5927 Miller St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "10304 W Belleview AveZoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "226 E 1st High St",
+    "City": "Central City"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "8035 S Quebec StZoom",
+    "City": "Centennial"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "10576 W Alameda Ave #2690Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "8300 Pomona Dr",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "1980 Dahlia St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:00 PMWednesday",
+    "Location": "12755 W Cedar Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:15 PMWednesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:15 PMWednesday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "825 Kohl St",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "5 Gross Dam Rd",
+    "City": "Coal Creek"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "690 Colorado Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "27640 CO-74",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "1602 S Parker Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "1400 Joliet St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "776 Peoria St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "9669 Huron St Suite #102",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "1525 Havana St b",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "1900 N Harlan St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "7131 Irving St #202",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "6490 Carr StZoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "8110 Vance DrZoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMWednesday",
+    "Location": "6190 E Quincy Ave",
+    "City": "Cherry Hills Village"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "1271 W Littleton Blvd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "2290 S Clayton St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "1400 S University Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMWednesday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "8:30 PMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:30 PMWednesday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "10:00 PMWednesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMWednesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMThursday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMThursday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "6:00 AMThursday",
+    "Location": "Zoom",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:30 AMThursday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMThursday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMThursday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMThursday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMThursday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMThursday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:45 AMThursday",
+    "Location": "3600 S Clarkson StZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMThursday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMThursday",
+    "Location": "8545 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMThursday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "1390 Brentwood St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMThursday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMThursday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMThursday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 AMThursday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 AMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:15 AMThursday",
+    "Location": "1959 N Hwy 83",
+    "City": "Franktown"
+  },
+  {
+    "Time": "8:30 AMThursday",
+    "Location": "ZoomPhone",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:00 AMThursday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:30 AMThursday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:30 AMThursday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMThursday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMThursday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "10:00 AMThursday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "11:00 AMThursday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "1117 Kimbark St",
+    "City": "Longmont"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "29823 Troutdale Scenic Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "1820 Broadway",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "10242 E 16th AveZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "8035 S Quebec St",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "29823 Troutdale Scenic Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "12:00 PMThursday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "1:00 PMThursday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "1:30 PMThursday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "2:00 PMThursday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "2:30 PMThursday",
+    "Location": "Zoom",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "3:00 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMThursday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMThursday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:00 PMThursday",
+    "Location": "ZoomPhone",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:00 PMThursday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "10576 W Alameda Ave STE 2Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMThursday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:35 PMThursday",
+    "Location": "6495 S Colorado Blvd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "5:45 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMThursday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMThursday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMThursday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "5927 Miller St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "915 E 9th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "194 S Mc Donnell St",
+    "City": "Byers"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "3690 Cherry Creek S Dr",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMThursday",
+    "Location": "1100 Fillmore StZoomPhone",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMThursday",
+    "Location": "7195 Simms St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "6:30 PMThursday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:30 PMThursday",
+    "Location": "6222 Roxborough Park Rd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:30 PMThursday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:30 PMThursday",
+    "Location": "11805 S Pine Dr",
+    "City": "Parker"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "2600 S Lewis Way #108Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "10304 W Belleview Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "595 14th St",
+    "City": "Burlington"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "1410 Colorado Blvd",
+    "City": "Idaho Springs"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "1820 Broadway",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "17701 W 16th Ave",
+    "City": "Golden"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "21755 E Smoky Hill Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "8484 S Valley Hwy Suite 250",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMThursday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:15 PMThursday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:15 PMThursday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:15 PMThursday",
+    "Location": "3250 E 6th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "191 E Orchard Rd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "825 Kohl St",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "3757 Ponderosa DrZoom",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "1400 Joliet St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "776 Peoria St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "9669 Huron St Suite #102",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "8120 Sheridan Boulevard",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "1525 Havana St b",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "1900 N Harlan St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "7131 Irving St #202",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "12099 Lowell Blvd",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "9200 W 10th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "1980 Dahlia St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "1401 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "7:30 PMThursday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "1271 W Littleton Blvd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "3701 W 50th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMThursday",
+    "Location": "3060 S Monaco Pkwy",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:30 PMThursday",
+    "Location": "3489 W 72nd Ave",
+    "City": "Westminster"
+  },
+  {
+    "Time": "8:30 PMThursday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "8:30 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:00 PMThursday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "10:00 PMThursday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMThursday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMFriday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMFriday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "6:30 AMFriday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMFriday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMFriday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMFriday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMFriday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMFriday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:45 AMFriday",
+    "Location": "3600 S Clarkson StZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMFriday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMFriday",
+    "Location": "8545 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMFriday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "1320 Arapahoe St",
+    "City": "Golden"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMFriday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMFriday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMFriday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 AMFriday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:15 AMFriday",
+    "Location": "1959 N Hwy 83",
+    "City": "Franktown"
+  },
+  {
+    "Time": "9:00 AMFriday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:30 AMFriday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:30 AMFriday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMFriday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMFriday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "11:00 AMFriday",
+    "Location": "Zoom",
+    "City": "Conifer"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "1820 Broadway",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "10242 E 16th AveZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "9998 Havekost Rd",
+    "City": "Conifer"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "8035 S Quebec St",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "8300 Pomona Dr",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMFriday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "2:00 PMFriday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMFriday",
+    "Location": "1311 York StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMFriday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMFriday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:00 PMFriday",
+    "Location": "ZoomPhone",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:00 PMFriday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "10576 W Alameda Ave STE 2Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMFriday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:45 PMFriday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMFriday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMFriday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMFriday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMFriday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "17701 W 16th Ave",
+    "City": "Golden"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "7051 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "8817 S Broadway",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "980 N Clarkson St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "27772 Iris Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "6:00 PMFriday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:30 PMFriday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:30 PMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "21755 E Smoky Hill Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "2551 W 84th Ave",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "325 S Banner St",
+    "City": "Elizabeth"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMFriday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:15 PMFriday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:15 PMFriday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "6245 Garrison St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "825 Kohl St",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "1602 S Parker Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "776 Peoria St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "9669 Huron St Suite #102",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "8120 Sheridan Boulevard",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "1525 Havana St b",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "1900 N Harlan St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "7131 Irving St #202",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "231 S Osceola St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMFriday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "106 Rosalie Rd",
+    "City": "Bailey"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "1271 W Littleton Blvd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "3690 Cherry Creek S DrZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMFriday",
+    "Location": "3489 W 72nd Ave",
+    "City": "Westminster"
+  },
+  {
+    "Time": "8:30 PMFriday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "9:30 PMFriday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "10:00 PMFriday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMFriday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMFriday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "10:00 PMFriday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 AMSaturday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 AMSaturday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMSaturday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMSaturday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:45 AMSaturday",
+    "Location": "8545 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMSaturday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:45 AMSaturday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMSaturday",
+    "Location": "5927 Miller St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMSaturday",
+    "Location": "1390 Brentwood St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 AMSaturday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMSaturday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMSaturday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMSaturday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMSaturday",
+    "Location": "7051 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "7:30 AMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "27640 CO-74",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "3601 S Sherman St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "7077 S Simms StZoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "3600 S Clarkson StPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "1601 S Clarkson St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "28628 Buffalo Park RdZoom",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "8:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "8:30 AMSaturday",
+    "Location": "7137 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "8:30 AMSaturday",
+    "Location": "9203 S University Blvd",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "8:30 AMSaturday",
+    "Location": "700 Bonnie Brae Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "690 Colorado Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "1959 N Hwy 83",
+    "City": "Franktown"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "2035 Ellis St",
+    "City": "Golden"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "9056 E Parker Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "5980 County Hwy 73Zoom",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "7051 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "9:00 AMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "9:15 AMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:30 AMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:30 AMSaturday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "9:30 AMSaturday",
+    "Location": "19580 Pilgrims Pl",
+    "City": "Parker"
+  },
+  {
+    "Time": "10:00 AMSaturday",
+    "Location": "700 S Franklin StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMSaturday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "10:00 AMSaturday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "10:00 AMSaturday",
+    "Location": "1980 Dahlia St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMSaturday",
+    "Location": "9203 S University Blvd",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "10:30 AMSaturday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "10:30 AMSaturday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "10:30 AMSaturday",
+    "Location": "7275 S Broadway",
+    "City": "Littleton"
+  },
+  {
+    "Time": "10:30 AMSaturday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "11:00 AMSaturday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "11:00 AMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "11:00 AMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "1410 Colorado Blvd",
+    "City": "Idaho Springs"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "10242 E 16th AveZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "11600 Quay St #200",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "12:00 PMSaturday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:15 PMSaturday",
+    "Location": "8131 S Pierce St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "2:00 PMSaturday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "2:00 PMSaturday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "2:00 PMSaturday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "3:00 PMSaturday",
+    "Location": "1311 York StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMSaturday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "4:15 PMSaturday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "4:30 PMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:00 PMSaturday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:00 PMSaturday",
+    "Location": "ZoomPhone",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "10576 W Alameda Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMSaturday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:45 PMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMSaturday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMSaturday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:00 PMSaturday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMSaturday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMSaturday",
+    "Location": "915 E 9th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMSaturday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:30 PMSaturday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "5455 W 38th Ave m",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "2600 S Lewis Way #108Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "7051 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMSaturday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:15 PMSaturday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:15 PMSaturday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "1602 S Parker Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "9669 Huron St Suite #102",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "12099 Lowell Blvd",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "3290 S Tower Rd",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "6673 W Chatfield Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:30 PMSaturday",
+    "Location": "9057 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "1271 W Littleton Blvd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMSaturday",
+    "Location": "2290 S Clayton St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:30 PMSaturday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "10:00 PMSaturday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMSaturday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMSaturday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 AMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 AMSunday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMSunday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:30 AMSunday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMSunday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:45 AMSunday",
+    "Location": "3600 S Clarkson StZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMSunday",
+    "Location": "Zoom",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMSunday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:45 AMSunday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMSunday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMSunday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "776 Peoria St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMSunday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "7964 S Depew StZoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "640 Main StZoom",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "Parking lot",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "5927 Miller St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "2525 W Evans Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "8:00 AMSunday",
+    "Location": "620 Elizabeth St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:30 AMSunday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "194 S Mc Donnell St",
+    "City": "Byers"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "1100 Fillmore St",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:00 AMSunday",
+    "Location": "ZoomPhone",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:15 AMSunday",
+    "Location": "2888 S Heather Gardens Way",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:15 AMSunday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:30 AMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "9:30 AMSunday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "9:30 AMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "1400 Joliet St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "Red Rocks Park and Amphitheatre",
+    "City": "Morrison"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "10:00 AMSunday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "10:30 AMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "11:00 AMSunday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "11:00 AMSunday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "11:00 AMSunday",
+    "Location": "19310 Stroh Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "11:00 AMSunday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "11:00 AMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "11:30 AMSunday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "6400 S University Blvd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "6400 S University Blvd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "ZoomPhone",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:00 PMSunday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "12:30 PMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:30 PMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "2:00 PMSunday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "2:00 PMSunday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMSunday",
+    "Location": "1311 York StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMSunday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMSunday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "4:00 PMSunday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "4:30 PMSunday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:00 PMSunday",
+    "Location": "6653 W Chatfield Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:00 PMSunday",
+    "Location": "3599 S Ivanhoe St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:00 PMSunday",
+    "Location": "809 S Washington StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "3489 W 72nd Ave #204",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "3757 Ponderosa Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:30 PMSunday",
+    "Location": "4101 E Hampden Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMSunday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMSunday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "3120 Irving St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "226 E 1st High St",
+    "City": "Central City"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "1500 Ford St",
+    "City": "Golden"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "2180 S University Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMSunday",
+    "Location": "7051 Parker Hills Ct",
+    "City": "Parker"
+  },
+  {
+    "Time": "6:30 PMSunday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "6:30 PMSunday",
+    "Location": "3690 E Cherry Creek S Dr",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "10304 W Belleview Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "1400 N Williams St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "790 S Corona StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "615 Fourth St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "3489 W 72nd Ave Rm 204",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:00 PMSunday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:15 PMSunday",
+    "Location": "10210 W 26th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "8997 S Broadway",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "12099 Lowell Blvd",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "5927 Miller St",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:30 PMSunday",
+    "Location": "9057 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "1400 S University Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMSunday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:30 PMSunday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "9:00 PMSunday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "10:00 PMSunday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMSunday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMMonday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMMonday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "6:30 AMMonday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMMonday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMMonday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMMonday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMMonday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMMonday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:45 AMMonday",
+    "Location": "3600 S Clarkson StZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMMonday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMMonday",
+    "Location": "8545 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMMonday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "1320 Arapahoe St",
+    "City": "Golden"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMMonday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMMonday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMMonday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 AMMonday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:15 AMMonday",
+    "Location": "1959 N Hwy 83",
+    "City": "Franktown"
+  },
+  {
+    "Time": "8:30 AMMonday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "9:00 AMMonday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:30 AMMonday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:30 AMMonday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMMonday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMMonday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "236 Tabor St",
+    "City": "Elizabeth"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "1820 Broadway",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "10242 E 16th AveZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "8035 S Quebec St",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "8300 Pomona Dr",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "3060 S Monaco Pkwy",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "1201 S Steele St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMMonday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "1:00 PMMonday",
+    "Location": "10304 W Belleview Ave",
+    "City": "Littleton"
+  },
+  {
+    "Time": "2:00 PMMonday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "2:30 PMMonday",
+    "Location": "Zoom",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "3:00 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "3:00 PMMonday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "3:00 PMMonday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:00 PMMonday",
+    "Location": "ZoomPhone",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:00 PMMonday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "Zoom",
+    "City": "Littleton"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "2701 S Indiana St",
+    "City": "Superior"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "1955 E Arizona Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "10576 W Alameda Ave STE 2Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 PMMonday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "5:45 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:45 PMMonday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMMonday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "5:45 PMMonday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "5:45 PMMonday",
+    "Location": "3690 Cherry Creek S Dr",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "700 S Franklin St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "17701 W 16th Ave",
+    "City": "Golden"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "6550 Wadsworth Blvd",
+    "City": "Arvada"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "9200 W 10th Ave",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "27772 Iris Dr",
+    "City": "Evergreen"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "600 Gilpin St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:00 PMMonday",
+    "Location": "1280 Vine StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:15 PMMonday",
+    "Location": "7691 S University Blvd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "Zoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "1400 S University Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "3489 W 72nd Ave",
+    "City": "Westminster"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "6222 Roxborough Park Rd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "6:30 PMMonday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "4300 S Lincoln St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "6240 S Broadway",
+    "City": "Littleton"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "231 Cheyenne St",
+    "City": "Kiowa"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "21761 US-40",
+    "City": "Limon"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "1400 N Williams St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "595 14th St",
+    "City": "Burlington"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "ZoomPhone",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "7:00 PMMonday",
+    "Location": "7267 Lowell Blvd",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:15 PMMonday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:15 PMMonday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "12755 W Cedar DrZoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "825 Kohl St",
+    "City": "Broomfield"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "3021 S University Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "1602 S Parker Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "1400 Joliet St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "776 Peoria St",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "9669 Huron St Suite #102",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "2420 S Federal Blvd",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "2320 E 46th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "1525 Havana St b",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "1900 N Harlan St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "10242 E 16th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "6150 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "3458 W 1st Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "7131 Irving St #202",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "6105 E 72nd Ave",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "7:30 PMMonday",
+    "Location": "3701 W 50th Ave",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "1899 S Irving St",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "700 S Franklin StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "9357 E Colfax Ave Unit E",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "1271 W Littleton Blvd",
+    "City": "Littleton"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "1350 Chambers Rd #201",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "1510 Glen Ayr Dr",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "3489 W 72nd Ave",
+    "City": "Westminster"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "3355 S Wadsworth Blvd H125",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 PMMonday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "8:30 PMMonday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "10:00 PMMonday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 PMMonday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "5:30 AMTuesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "6:00 AMTuesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "6:00 AMTuesday",
+    "Location": "Zoom",
+    "City": "Conifer"
+  },
+  {
+    "Time": "6:30 AMTuesday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "6:30 AMTuesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMTuesday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMTuesday",
+    "Location": "Zoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "6:30 AMTuesday",
+    "Location": "10210 W 26th Ave #12",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:30 AMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125ZoomPhone",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "6:45 AMTuesday",
+    "Location": "3600 S Clarkson StZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMTuesday",
+    "Location": "8484 S Valley Hwy",
+    "City": "Englewood"
+  },
+  {
+    "Time": "6:45 AMTuesday",
+    "Location": "8545 E Dry Creek Rd",
+    "City": "Centennial"
+  },
+  {
+    "Time": "6:45 AMTuesday",
+    "Location": "8391 Burnley CtZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "1865 S Pearl StZoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "Zoom",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "1390 Brentwood St",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "5455 W 38th Ave Unit MZoom",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "7:00 AMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMTuesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "7:30 AMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "7:30 AMTuesday",
+    "Location": "3489 W 72nd AveZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "7:30 AMTuesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "7:30 AMTuesday",
+    "Location": "Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "8:00 AMTuesday",
+    "Location": "11000 E Yale Ave #80",
+    "City": "Aurora"
+  },
+  {
+    "Time": "8:00 AMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "8:15 AMTuesday",
+    "Location": "1959 N Hwy 83",
+    "City": "Franktown"
+  },
+  {
+    "Time": "9:00 AMTuesday",
+    "Location": "Zoom",
+    "City": "Bennett"
+  },
+  {
+    "Time": "9:30 AMTuesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "9:30 AMTuesday",
+    "Location": "2122 S Lafayette St",
+    "City": "Denver"
+  },
+  {
+    "Time": "10:00 AMTuesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "10:00 AMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "15210 E 6th Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "9203 S University BlvdZoom",
+    "City": "Highlands Ranch"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "1050 Wadsworth Blvd",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "1865 S Pearl St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "Zoom",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "1117 Kimbark St",
+    "City": "Longmont"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "8250 W 80th Ave #12",
+    "City": "Arvada"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "147 2nd Pl",
+    "City": "Brighton"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "16732 E Iliff Ave",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "404 Jerry St",
+    "City": "Castle Rock"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "11674 Huron St Suite 400",
+    "City": "Northglenn"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "3737 S Broadway",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "1820 Broadway",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "1311 York St",
+    "City": "Denver"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "7275 Monaco St",
+    "City": "Commerce City"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "9650 Jordan Rd",
+    "City": "Parker"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "10242 E 16th AveZoom",
+    "City": "Aurora"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "12795 US Hwy 285",
+    "City": "Conifer"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "8801 Fox Dr Suite 200",
+    "City": "Thornton"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "3355 S Wadsworth Blvd H125Zoom",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "3600 S Clarkson St",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "10576 W Alameda Ave STE 2",
+    "City": "Lakewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "8484 S Valley HwyZoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "Zoom",
+    "City": "Englewood"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "8035 S Quebec St",
+    "City": "Centennial"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "7964 S Depew St",
+    "City": "Littleton"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "7267 Lowell BlvdZoom",
+    "City": "Westminster"
+  },
+  {
+    "Time": "12:00 PMTuesday",
+    "Location": "5455 W 38th Ave Unit M",
+    "City": "Wheat Ridge"
+  },
+  {
+    "Time": "12:15 PMTuesday",
+    "Location": "3601 S Sherman St",
+    "City": "Englewood"
+  }
+]
